@@ -1078,7 +1078,7 @@ window.DS = {
     },
     {
       "id": "DS-14",
-      "name": "FIFA 23 TEE",
+      "name": "FIFA T",
       "description": "The FIFA 23 Tee brings together dark aesthetics, metallic detailing, and rebellious streetwear culture. Featuring a striking chrome-inspired stitched graphic on the back, the design showcases a mysterious voodoo-doll illustration framed by bold abstract numerals and distressed FIFA lettering.\n\nThe front keeps things minimal with a subtle three-line chrome emblem placed near the chest, creating a b",
       "colorName": "Black",
       "cover": "back",
