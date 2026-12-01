@@ -1075,6 +1075,31 @@ window.DS = {
       "tee": "images/tee-ds-13-back-mwg513zs.webp",
       "teeFront": "images/tee-ds-13-front-mwg50ytv.webp",
       "newUntil": "2026-12-05"
+    },
+    {
+      "id": "DS-14",
+      "name": "FIFA 23 TEE",
+      "description": "The FIFA 23 Tee brings together dark aesthetics, metallic detailing, and rebellious streetwear culture. Featuring a striking chrome-inspired stitched graphic on the back, the design showcases a mysterious voodoo-doll illustration framed by bold abstract numerals and distressed FIFA lettering.\n\nThe front keeps things minimal with a subtle three-line chrome emblem placed near the chest, creating a b",
+      "colorName": "Black",
+      "cover": "back",
+      "prices": {
+        "regular": 999,
+        "oversized": 1099
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "printFocus": "50% 45%",
+      "newUntil": "2026-12-22",
+      "front": "images/tee-ds-14-front-mx4rl4ag.webp",
+      "back": "images/tee-ds-14-back-mx4rl7b5.webp",
+      "print": "back",
+      "tee": "images/tee-ds-14-back-mx4rl7b5.webp",
+      "teeFront": "images/tee-ds-14-front-mx4rl4ag.webp"
     }
   ],
   "gallery": [],
