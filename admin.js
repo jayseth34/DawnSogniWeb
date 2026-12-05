@@ -367,7 +367,7 @@
     const cat = $("#s-chart-cat").value, fit = $("#s-chart-fit").value, key = fit ? `${cat}-${fit}` : cat;
     keepCharts();
     if (data.sizeCharts[key]) return alert("That chart already exists. Edit it above.");
-    const top = cat === "shirts"; // shirts are measured at the chest, bottoms at the waist
+    const top = cat === "shirts" || cat === "hoodies"; // tops are measured at the chest, bottoms at the waist
     data.sizeCharts[key] = { title: `${CATS[cat].name}${fit ? " · " + FITS[fit] + " fit" : ""}`, columns: [top ? "Chest (in)" : "Waist (in)", "Length (in)"], rows: CATS[cat].defaults.map(z => [z, "", ""]) };
     markDirty(); renderSettings();
   });

@@ -34,11 +34,11 @@ Fonts: Chakra Petch and Grenze Gotisch (SIL Open Font License).
 - `sitemap.xml` can be submitted in Google Search Console.
 
 ## Product types
-Tees, shirts, trousers and trackpants (`categories.js` lists each type's fits and sizes; add a type there).
+Tees, shirts, hoodies, trousers and trackpants (`categories.js` lists each type's fits and sizes; add a type there).
 - In the admin, pick **Type** on a product; the fits, prices and sizes change to suit it.
 - A product without `category` is a tee, so all older products stay exactly as they were.
 - Size charts: `regular` / `oversized` are the tee charts. Other types use `trousers`, `shirts`, `trackpants` (all fits) or e.g. `trousers-baggy` (one fit). Add them under Settings → "Add a size chart for".
-- Once more than one type is in the shop, the filter tabs become All / Tees / Shirts / Trousers / Trackpants.
+- Once more than one type is in the shop, the filter tabs become All / Tees / Shirts / Hoodies / Trousers / Trackpants.
 
 ## Sold out
 - Products list → **Mark sold out** / **Back in stock** (whole product), or Edit → Stock → tick single sizes.

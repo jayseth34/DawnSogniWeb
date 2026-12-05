@@ -98,7 +98,7 @@
   const productLink = id => (window.location.origin + window.location.pathname).replace(/index\.html$/, "") + "p/" + String(id).toLowerCase().replace(/[^a-z0-9]+/g, "-") + ".html";
   const WA_TEXT = {
     general: "Hi Dawn Sogni! I'd like to know more about your designs.",
-    custom: "Hi Dawn Sogni! I have my own design I'd like printed or embroidered. I'll attach the file here.\n\nGarment (tee / polo / embroidered shirt / print only):\nSize:\nPrint size on the garment:"
+    custom: "Hi Dawn Sogni! I have my own design I'd like printed or embroidered. I'll attach the file here.\n\nGarment (tee / polo / hoodie / embroidered shirt / print only):\nSize:\nPrint size on the garment:"
   };
   $$("[data-wa]").forEach(a => (a.href = wa(WA_TEXT[a.dataset.wa])));
   const ig = `https://instagram.com/${D.instagram}`;
@@ -251,11 +251,14 @@
     shirt: { body: "M150 28L200 74L250 28L322 52L384 330L344 342L300 160L300 410L100 410L100 160L56 342L16 330L78 52Z",
       extra: "M150 28L176 70L200 74L224 70L250 28M200 74L200 410M207 120a3 3 0 1 0 .1 0M207 180a3 3 0 1 0 .1 0M207 240a3 3 0 1 0 .1 0M207 300a3 3 0 1 0 .1 0M207 360a3 3 0 1 0 .1 0",
       lines: { shoulder: [[78, 18], [322, 18], "up"], chest: [[102, 196], [298, 196], "up"], length: [[280, 82], [280, 408], "side"], sleeve: [[338, 70], [394, 326], "side"], collar: [[200, 74], [200, 74], "dot"] } },
+    hoodie: { body: "M140 42Q200 72 260 42L330 62L388 330L346 344L318 186L318 410L82 410L82 186L54 344L12 330L70 62Z",
+      extra: "M140 42Q128 -4 200 -8Q272 -4 260 42M184 64L184 118M216 64L216 118M128 300L272 300L292 392L108 392Z",
+      lines: { shoulder: [[70, 54], [330, 54], "up"], chest: [[84, 206], [316, 206], "up"], length: [[300, 78], [300, 408], "side"], sleeve: [[338, 68], [386, 324], "side"] } },
     bottom: { body: "M110 20L290 20L300 62L332 410L234 410L203 160L197 160L166 410L68 410L100 62Z",
       extra: "M108 34L292 34",
       lines: { waist: [[110, 14], [290, 14], "up"], hip: [[101, 92], [299, 92], "up"], thigh: [[94, 200], [196, 200], "up"], opening: [[70, 396], [164, 396], "up"], inseam: [[208, 168], [238, 404], "side"], length: [[352, 20], [352, 410], "side"] } }
   };
-  const garmentOf = c => (c === "shirts" ? "shirt" : c === "trousers" || c === "trackpants" ? "bottom" : "top");
+  const garmentOf = c => (c === "shirts" ? "shirt" : c === "hoodies" ? "hoodie" : c === "trousers" || c === "trackpants" ? "bottom" : "top");
   // read a chart column: which line it belongs to, or whether it's the wearer's own measurement
   const colInfo = name => {
     const n = name.toLowerCase(), unit = /\(cm\)/.test(n) ? " cm" : "″";

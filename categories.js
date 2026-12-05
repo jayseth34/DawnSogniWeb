@@ -17,6 +17,11 @@ window.DS_CATS = {
     fits: ["regular", "oversized", "slim"], prices: {},
     sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], defaults: ["S", "M", "L", "XL", "XXL"]
   },
+  hoodies: {
+    name: "Hoodies", one: "Hoodie",
+    fits: ["regular", "oversized"], prices: {},
+    sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], defaults: ["S", "M", "L", "XL", "XXL"]
+  },
   trousers: {
     name: "Trousers", one: "Trousers",
     fits: ["regular", "relaxed", "baggy", "slim"], prices: {},
