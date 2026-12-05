@@ -1100,6 +1100,30 @@ window.DS = {
       "print": "back",
       "tee": "images/tee-ds-14-back-mx4rl7b5.webp",
       "teeFront": "images/tee-ds-14-front-mx4rl4ag.webp"
+    },
+    {
+      "id": "DS-15",
+      "name": "FOREST ESSENTIALS ZIP-UP HOODIE",
+      "description": "Fuel your fire. Follow your own path.\n\nDesigned for effortless everyday wear, the Forest Essentials Zip-Up Hoodie combines a rich forest-green colourway with clean, functional detailing. Featuring a minimal cream-toned chest patch with bold yellow and black graphics, it brings a subtle motorsport-inspired edge to contemporary streetwear.\n\nThe full-zip front, adjustable hood with contrast-patterned",
+      "colorName": "Forest Green",
+      "cover": "front",
+      "prices": {
+        "regular": 1299
+      },
+      "sizes": [
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "printFocus": "50% 45%",
+      "newUntil": "2026-12-26",
+      "front": "images/tee-ds-15-front-mxafa74q.webp",
+      "back": "images/tee-ds-15-back-mxafaagd.webp",
+      "print": "front",
+      "category": "hoodies",
+      "tee": "images/tee-ds-15-front-mxafa74q.webp",
+      "teeFront": "images/tee-ds-15-back-mxafaagd.webp"
     }
   ],
   "gallery": [],
